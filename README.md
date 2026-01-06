@@ -1,4 +1,5 @@
 # 🧬 Invasive Procedure
+![Invasive Procedure](img/capa_do_jogo.png)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-purple" />
